@@ -20,12 +20,11 @@ const dmSans = DM_Sans({
 const APP_URL = "https://pickulator.com";
 const APP_DESCRIPTION = "The AI-powered way your group decides where to eat.";
 
-// GA4 property "Pickulator Web" under the KatchingStacks Analytics account
-// (kept its stream ID from when the app was still called "KanPassIt" - the
-// stream's site URL was updated to pickulator.com, the measurement ID
-// itself doesn't change on a rename). Not a secret: measurement IDs are
-// meant to be public, they're embedded client-side in every pageview.
-const GA_MEASUREMENT_ID = "G-4FD4X607Z7";
+// Pickulator's own GA4 property (556147030). Do NOT use G-4FD4X607Z7 here:
+// that is KanPassIt's tag, a separate app with its own analytics.
+// Not a secret: measurement IDs are meant to be public, they're embedded
+// client-side in every pageview.
+const GA_MEASUREMENT_ID = "G-2NEWHK9ZZS";
 
 export const metadata: Metadata = {
   metadataBase: new URL(APP_URL),
